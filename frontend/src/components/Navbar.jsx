@@ -1,0 +1,3 @@
+import {NavLink,useNavigate} from 'react-router-dom';
+import {useProfile} from '../context/ProfileContext';
+export default function Navbar(){const {profile,selectProfile}=useProfile();const navigate=useNavigate();return <header className="nav"><NavLink className="brand" to="/home">STREAMLY<span>.</span></NavLink><nav><NavLink to="/home">Home</NavLink><NavLink to="/browse">Browse</NavLink><NavLink to="/activity">My Activity</NavLink><NavLink to="/admin">Admin</NavLink></nav><button className="secondary" onClick={()=>{selectProfile(null);navigate('/');}}>{profile?.name || 'Profile'} · Switch</button></header>}
