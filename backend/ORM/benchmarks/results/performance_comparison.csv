@@ -1,0 +1,11 @@
+scenario,function,baseline_queries,optimized_queries,query_reduction_pct,baseline_avg_ms,optimized_avg_ms,average_time_reduction_pct,baseline_median_ms,optimized_median_ms,median_time_reduction_pct,result_identical
+profiles,get_profiles,1,1,0.0,1.5899,1.636,-2.9,1.3838,1.5233,-10.08,True
+all_titles,get_titles,213,2,99.06,82.7092,5.7429,93.06,74.5755,5.3867,92.78,True
+10_titles,get_titles,21,2,90.48,10.8038,2.6215,75.74,9.5121,2.2689,76.15,True
+movies,get_titles,123,2,98.37,44.4184,4.0536,90.87,43.6829,3.9161,91.04,True
+tv_series,get_titles,91,2,97.8,29.7271,2.96,90.04,29.8331,2.8201,90.55,True
+movie_details,get_title,5,3,40.0,2.2104,2.4284,-9.86,1.7255,2.2786,-32.05,True
+series_details,get_title,9,5,44.44,4.3261,3.4707,19.77,3.886,3.1301,19.45,True
+rating_history,get_ratings,3,1,66.67,3.0886,1.5808,48.82,2.2902,0.9643,57.89,True
+watch_history,get_watch_history,4,1,75.0,3.8967,1.2097,68.96,3.3678,1.1516,65.81,True
+statistics,get_statistics,12,8,33.33,10.7404,13.6011,-26.63,10.7467,12.5263,-16.56,True

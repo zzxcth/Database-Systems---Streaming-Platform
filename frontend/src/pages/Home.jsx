@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 
-import { getTitles, getRecommendations } from "../services/api";
+import { getTitles, getRecommendations, saveFeedback } from "../services/api";
 
 import { useProfile } from "../context/useProfile";
 
@@ -21,6 +21,9 @@ export default function Home() {
 function HomeContent({ profile }) {
   const [data, setData] = useState(null);
   const [error, setError] = useState("");
+  const [feedbackError, setFeedbackError] = useState("");
+  const [busy, setBusy] = useState(false);
+  const navigate = useNavigate();
 
   useEffect(() => {
     let active = true;
@@ -51,6 +54,16 @@ function HomeContent({ profile }) {
   }
 
   const featured = data.recs[0] || data.titles[0];
+
+  async function feedback(movie) {
+    if (busy) return;
+    setBusy(true); setFeedbackError("");
+    try {
+      await saveFeedback(profile.id, movie.recommendation_id, "Click");
+      navigate(`/movie/${movie.id}`, {state: {recommendationId: movie.recommendation_id}});
+    } catch (e) { setFeedbackError(e.message); }
+    finally { setBusy(false); }
+  }
 
   return (
     <main>
@@ -90,11 +103,9 @@ function HomeContent({ profile }) {
             </p>
           )}
 
-          {featured && (
-            <Link className="primary" to={`/movie/${featured.id}`}>
-              View details
-            </Link>
-          )}
+          {featured && (featured.recommendation_id != null ? <div className="watch-actions">
+            <button className="primary" disabled={busy} onClick={() => feedback(featured)}>View details</button>
+          </div> : <Link className="primary" to={`/movie/${featured.id}`}>View details</Link>)}
         </div>
 
         {featured && (
@@ -106,7 +117,8 @@ function HomeContent({ profile }) {
 
       {/* Personalized Recommendations */}
 
-      <MovieRow title="Recommended for you" movies={data.recs} />
+      {feedbackError && <p role="alert">{feedbackError}</p>}
+      <MovieRow title="Recommended for you" movies={data.recs} onFeedback={feedback} busy={busy} />
 
       {/* Full Catalog */}
 

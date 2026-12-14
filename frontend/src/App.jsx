@@ -44,7 +44,7 @@ function AppRoutes() {
   const { account, loading } = useAuth();
   if (loading) return <main>Checking session…</main>;
   return (
-    <ProfileProvider key={account?.email || "guest"}>
+    <ProfileProvider key={account?.email || "guest"} initialProfile={account?.active_profile ?? null}>
       <Routes>
         <Route path="/login" element={<Login />} />
         <Route path="/register" element={<Register />} />

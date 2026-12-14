@@ -1,0 +1,1 @@
+"""Isolated ORM repository tests."""

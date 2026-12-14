@@ -1,9 +1,11 @@
 import { useEffect, useState } from "react";
-import { useParams } from "react-router-dom";
+import { useParams, useNavigate } from "react-router-dom";
 
 import {
   getTitle,
   getRatings,
+  getRecommendations,
+  saveFeedback,
   saveRating,
   mockMode,
   writesEnabled,
@@ -13,6 +15,7 @@ import { useProfile } from "../context/useProfile";
 
 import RatingStars from "../components/RatingStars";
 import Poster from "../components/Poster";
+import WatchProgress from "../components/WatchProgress";
 
 // ==========================
 // Movie Details Entry
@@ -40,6 +43,10 @@ export default function MovieDetails() {
 // ==========================
 
 function MovieDetailsContent({ id, profileId }) {
+  const navigate = useNavigate();
+  const [recommendationId, setRecommendationId] = useState(null);
+  const [feedbackBusy, setFeedbackBusy] = useState(false);
+  const [feedbackError, setFeedbackError] = useState("");
   const [movie, setMovie] = useState(null);
   const [rating, setRating] = useState(0);
   const [message, setMessage] = useState("");
@@ -79,6 +86,37 @@ function MovieDetailsContent({ id, profileId }) {
       active = false;
     };
   }, [id, profileId]);
+
+  // Look up the active recommendation for this profile and title.
+  // Do not block movie details if recommendation retrieval fails.
+  useEffect(() => {
+    let active = true;
+    getRecommendations(profileId)
+      .then((rows) => {
+        if (active) {
+          const rec = rows.find((row) => String(row.id) === String(id));
+          setRecommendationId(rec?.recommendation_id ?? null);
+        }
+      })
+      .catch(() => {
+        if (active) setRecommendationId(null);
+      });
+    return () => { active = false; };
+  }, [id, profileId]);
+
+  async function dismissRecommendation() {
+    if (recommendationId == null || feedbackBusy) return;
+    setFeedbackBusy(true);
+    setFeedbackError("");
+    try {
+      await saveFeedback(profileId, recommendationId, "Dismiss");
+      navigate("/home", { replace: true });
+    } catch (e) {
+      setFeedbackError(e.message);
+    } finally {
+      setFeedbackBusy(false);
+    }
+  }
 
   // Save rating
 
@@ -138,8 +176,23 @@ function MovieDetailsContent({ id, profileId }) {
           </div>
 
           <p>{movie.description || "No description available."}</p>
+
+          {recommendationId != null && (
+            <div className="watch-actions">
+              <button
+                className="secondary"
+                disabled={feedbackBusy}
+                onClick={dismissRecommendation}
+              >
+                {feedbackBusy ? "Saving..." : "Not interested"}
+              </button>
+              {feedbackError && <p role="alert">{feedbackError}</p>}
+            </div>
+          )}
         </div>
       </div>
+
+      <WatchProgress movie={movie} profileId={profileId} recommendationId={recommendationId} />
 
       {/* Rating Section */}
 

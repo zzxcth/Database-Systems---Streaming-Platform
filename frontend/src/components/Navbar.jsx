@@ -11,8 +11,16 @@ export default function Navbar() {
   async function leave() {
     try {
       await signOut();
-      selectProfile(null);
       navigate("/login", { replace: true });
+    } catch (e) {
+      setError(e.message);
+    }
+  }
+  async function switchProfile() {
+    setError("");
+    try {
+      await selectProfile(null);
+      navigate("/profiles");
     } catch (e) {
       setError(e.message);
     }
@@ -38,10 +46,7 @@ export default function Navbar() {
       {!admin && profile && (
         <button
           className="secondary"
-          onClick={() => {
-            selectProfile(null);
-            navigate("/profiles");
-          }}
+          onClick={switchProfile}
         >
           {profile.name} · Switch
         </button>

@@ -1,0 +1,68 @@
+[
+    {
+        "scenario": "profiles",
+        "function": "get_profiles",
+        "kwargs": {}
+    },
+    {
+        "scenario": "all_titles",
+        "function": "get_titles",
+        "kwargs": {}
+    },
+    {
+        "scenario": "10_titles",
+        "function": "get_titles",
+        "kwargs": {
+            "limit": 10
+        }
+    },
+    {
+        "scenario": "movies",
+        "function": "get_titles",
+        "kwargs": {
+            "content_type": "movie"
+        }
+    },
+    {
+        "scenario": "tv_series",
+        "function": "get_titles",
+        "kwargs": {
+            "content_type": "series"
+        }
+    },
+    {
+        "scenario": "movie_details",
+        "function": "get_title",
+        "kwargs": {
+            "content_id": 39
+        }
+    },
+    {
+        "scenario": "series_details",
+        "function": "get_title",
+        "kwargs": {
+            "content_id": 63
+        }
+    },
+    {
+        "scenario": "rating_history",
+        "function": "get_ratings",
+        "kwargs": {
+            "profile_id": 1,
+            "email": "ava96@example.com"
+        }
+    },
+    {
+        "scenario": "watch_history",
+        "function": "get_watch_history",
+        "kwargs": {
+            "profile_id": 1,
+            "email": "olivia72@example.com"
+        }
+    },
+    {
+        "scenario": "statistics",
+        "function": "get_statistics",
+        "kwargs": {}
+    }
+]

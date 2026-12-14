@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "batch": {
+    "date": "2026-12-13",
+    "last_id": 180
+  },
+  "fingerprints": {
+    "catalog": {
+      "CONTENT": "818f43719663ac11af6563115ae7decd9941bfaca6c8f216dc987ca6f8aa9864",
+      "GENRE": "c4a8409755e40124a7d7872fecd3450c4fa56311e890c92394fd5889c18d0d89",
+      "CLASSIFIED_AS": "0fe8800fd08c7613d1d1be97ba4bd490e48a3f54f6555f3ebc0200b4ef4f9652",
+      "feature_version": 1
+    },
+    "behavior": {
+      "PROFILE": "1a325eacac849333321aebc232b5a98e1254bfbd96053fc61016fdbbfa5e180a",
+      "WATCH_HISTORY": "e060e9517ebbb99d54ad6562634dc1295aa28b0af8dc0ea5676c2beb92481504",
+      "RATING": "9aae0e7a1f9e0a92db3b37398b2022e7a9920232614e4dfd02016e1fb1ff78db",
+      "RECOMMENDATION_INTERSECTION": "abc25ee6640c5106b98f381aaafa4e88586274cb1beb3e02827b9dbe6fb3fc48",
+      "released_content": "0d20302500fe437253babce03ae0a6a0b68afeabf89c4d0b75b7f7f8f08c27a7",
+      "top_k": 5
+    }
+  },
+  "publication": {
+    "status": "inserted",
+    "rows": 90,
+    "first_id": 91,
+    "last_id": 180,
+    "publication_date": "2026-12-13"
+  }
+}

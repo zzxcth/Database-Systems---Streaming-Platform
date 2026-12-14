@@ -1,0 +1,11 @@
+scenario,function,runs,warmup,average_queries,min_queries,max_queries,average_time_ms,median_time_ms,min_time_ms,max_time_ms
+profiles,get_profiles,10,2,1,1,1,0.7452,0.6867,0.5375,1.3843
+all_titles,get_titles,10,2,213,213,213,157.8376,143.7778,121.0213,213.3818
+10_titles,get_titles,10,2,21,21,21,10.5475,9.8682,6.9068,18.6531
+movies,get_titles,10,2,123,123,123,41.9284,41.3123,36.7422,47.4034
+tv_series,get_titles,10,2,91,91,91,32.8843,33.2208,27.5319,41.1587
+movie_details,get_title,10,2,5,5,5,2.4245,2.3393,1.5166,3.5091
+series_details,get_title,10,2,9,9,9,4.9961,5.0366,3.1472,7.704
+rating_history,get_ratings,10,2,3,3,3,1.5836,1.2865,1.1963,2.565
+watch_history,get_watch_history,10,2,4,4,4,2.5471,2.1635,1.9245,4.2804
+statistics,get_statistics,10,2,12,12,12,8.4792,7.856,6.9056,12.2151

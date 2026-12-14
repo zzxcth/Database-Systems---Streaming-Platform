@@ -705,3 +705,17 @@ p {
     gap: 12px;
   }
 }
+
+/* ML integration */
+.pipeline-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.pipeline-result { margin-top: 18px; padding: 16px; border: 1px solid var(--border); border-radius: 8px; overflow-wrap: anywhere; }
+.pipeline-error { color: var(--danger); }
+
+/* Simulated viewing and recommendation feedback */
+.watch-slider, .watch-episode { display: grid; gap: 10px; margin: 16px 0; }
+.watch-slider input { width: min(100%, 520px); accent-color: var(--highlight); }
+.watch-episode select { width: min(100%, 520px); padding: 10px; background: var(--input-background); color: var(--text); border: 1px solid var(--border); border-radius: 8px; }
+.watch-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; margin: 12px 0; }
+.featured-info .watch-actions .primary { margin-top: 0; }
+.recommendation-card-button { display: block; width: 100%; border: 0; padding: 0; background: none; color: inherit; text-align: left; }
+.dismiss-button { width: 100%; margin-top: 9px; padding: 8px; font-size: 12px; }
