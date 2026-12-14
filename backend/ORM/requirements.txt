@@ -1,0 +1,13 @@
+# CPython 3.12, 64-bit
+
+# ORM and Database Connectivity
+SQLAlchemy
+PyMySQL
+python-dotenv
+tzdata
+
+# Data Processing and Benchmarking
+pandas
+
+# Testing
+pytest

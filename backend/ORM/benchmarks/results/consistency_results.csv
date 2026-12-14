@@ -1,0 +1,11 @@
+scenario,result_identical
+profiles,True
+all_titles,True
+10_titles,True
+movies,True
+tv_series,True
+movie_details,True
+series_details,True
+rating_history,True
+watch_history,True
+statistics,True
