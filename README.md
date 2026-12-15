@@ -494,14 +494,6 @@ Streamly is an academic prototype, not a commercial streaming service. It suppor
 
 The synchronous pipeline API is suitable for the current demonstration scale; future work could include a durable background job queue, production deployment, richer monitoring, direct unstructured data ingestion, recommendation quality evaluation, more scalable catalog retrieval, and enhanced security controls.
 
-## 15. Team Contributions
-
-| Team role                  | Main contributions                                                                                                                                                     |
-| -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| A — Machine Learning       | Content feature extraction, recommendation ranking, change detection, retraining, publication and monitoring                                                           |
-| B — Database and ORM       | Relational mapping, repository functions, query optimization, benchmarks and database validation                                                                       |
-| C — Full-stack Integration | React UI, Flask API, Cloud SQL configuration, authentication, role management, response adapters, simulated activity/feedback, ML dashboard and end-to-end integration |
-
 The integrated application combines these modules into an end-to-end workflow from user interaction to database persistence, ML processing and recommendation delivery.
 
 ---
