@@ -496,6 +496,14 @@ The synchronous pipeline API is suitable for the current demonstration scale; fu
 
 The integrated application combines these modules into an end-to-end workflow from user interaction to database persistence, ML processing and recommendation delivery.
 
+## 15. Team Contributions
+
+| Team Member | NetID | Responsibilities |
+|---|---|---|
+| Cindy Chang | tc4869 | Database Implementation, Cloud Infrastructure, Full-Stack Application Development and Integration. Local MySQL and Google Cloud SQL setup, database management, frontend and backend development, end-to-end system integration and testing, project coordination, and final documentation. |
+| Vanessia Liu | yl14995 | Machine Learning and ORM Development. Recommendation model development, ML pipeline implementation, automated change detection and retraining, SQLAlchemy ORM implementation, repository development, ORM query optimization, and module testing and validation. |
+| Yu-Chi Lin | yl14948 | Business Analytics and SQL Optimization. Business use case design, business process modeling, workflow documentation, SQL query optimization, database indexing, performance evaluation, reference architecture, and data governance. |
+
 ---
 
 Developed for the NYU Database Systems course final project.
