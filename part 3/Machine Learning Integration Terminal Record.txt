@@ -1,0 +1,81 @@
+(base) cindychang@CindydeMacBook-Pro Machine_Learning % ls
+database.py			README.md
+feedback_analysis.csv		requirements.txt
+lake.py				results
+ML_RECOMMENDATION.csv		train.py
+model_evaluation.csv		trained_models
+models.py			verify_pipeline.py
+publish_recommendations.py
+(base) cindychang@CindydeMacBook-Pro Machine_Learning % python3 --version
+Python 3.12.7
+(base) cindychang@CindydeMacBook-Pro Machine_Learning % python3 -m venv .venv
+source .venv/bin/activate
+(.venv) (base) cindychang@CindydeMacBook-Pro Machine_Learning % python -m pip install -r requirements.txt
+Collecting numpy==2.3.5 (from -r requirements.txt (line 2))
+  Downloading numpy-2.3.5-cp312-cp312-macosx_14_0_arm64.whl.metadata (62 kB)
+Collecting scipy==1.18.1 (from -r requirements.txt (line 3))
+  Downloading scipy-1.18.1-cp312-cp312-macosx_14_0_arm64.whl.metadata (62 kB)
+Collecting pandas==3.0.1 (from -r requirements.txt (line 4))
+  Downloading pandas-3.0.1-cp312-cp312-macosx_11_0_arm64.whl.metadata (79 kB)
+Collecting scikit-learn==1.9.1 (from -r requirements.txt (line 5))
+  Downloading scikit_learn-1.9.1-cp312-cp312-macosx_12_0_arm64.whl.metadata (9.3 kB)
+Collecting joblib==1.6.0 (from -r requirements.txt (line 6))
+  Downloading joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+Collecting threadpoolctl==3.8.0 (from -r requirements.txt (line 7))
+  Downloading threadpoolctl-3.8.0-py3-none-any.whl.metadata (29 kB)
+Collecting SQLAlchemy==2.1.9 (from -r requirements.txt (line 8))
+  Downloading sqlalchemy-2.1.9-cp312-cp312-macosx_11_0_arm64.whl.metadata (9.7 kB)
+Collecting PyMySQL==1.2.4 (from -r requirements.txt (line 9))
+  Downloading pymysql-1.2.4-py3-none-any.whl.metadata (4.2 kB)
+Collecting python-dateutil>=2.8.2 (from pandas==3.0.1->-r requirements.txt (line 4))
+  Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting narwhals>=2.0.1 (from scikit-learn==1.9.1->-r requirements.txt (line 5))
+  Downloading narwhals-2.30.0-py3-none-any.whl.metadata (15 kB)
+Collecting cloudpickle>=3.0 (from joblib==1.6.0->-r requirements.txt (line 6))
+  Downloading cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+Collecting typing-extensions>=4.6.0 (from SQLAlchemy==2.1.9->-r requirements.txt (line 8))
+  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting tzdata (from python-dateutil>=2.8.2->pandas==3.0.1->-r requirements.txt (line 4))
+  Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Downloading numpy-2.3.5-cp312-cp312-macosx_14_0_arm64.whl (5.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.1/5.1 MB 3.0 MB/s eta 0:00:00
+Downloading scipy-1.18.1-cp312-cp312-macosx_14_0_arm64.whl (20.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 20.5/20.5 MB 3.0 MB/s eta 0:00:00
+Downloading pandas-3.0.1-cp312-cp312-macosx_11_0_arm64.whl (9.9 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.9/9.9 MB 3.0 MB/s eta 0:00:00
+Downloading scikit_learn-1.9.1-cp312-cp312-macosx_12_0_arm64.whl (8.3 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.3/8.3 MB 3.0 MB/s eta 0:00:00
+Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
+Downloading threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+Downloading sqlalchemy-2.1.9-cp312-cp312-macosx_11_0_arm64.whl (2.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.5/2.5 MB 2.9 MB/s eta 0:00:00
+Downloading pymysql-1.2.4-py3-none-any.whl (46 kB)
+Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+Downloading narwhals-2.30.0-py3-none-any.whl (510 kB)
+Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Installing collected packages: tzdata, typing-extensions, threadpoolctl, PyMySQL, numpy, narwhals, cloudpickle, SQLAlchemy, scipy, python-dateutil, joblib, scikit-learn, pandas
+Successfully installed PyMySQL-1.2.4 SQLAlchemy-2.1.9 cloudpickle-3.1.3 joblib-1.6.0 narwhals-2.30.0 numpy-2.3.5 pandas-3.0.1 python-dateutil-4.0.0 scikit-learn-1.9.1 scipy-1.18.1 threadpoolctl-3.8.0 typing-extensions-4.16.0 tzdata-2026.6
+
+[notice] A new release of pip is available: 24.2 -> 26.3
+[notice] To update, run: pip install --upgrade pip
+(.venv) (base) cindychang@CindydeMacBook-Pro Machine_Learning % export DB_HOST="34.16.97.205"
+export DB_PORT="3306"
+export DB_USER="root"
+export DB_NAME="streaming_platform"
+(.venv) (base) cindychang@CindydeMacBook-Pro Machine_Learning % read -s "DB_PASSWORD?MySQL password: "
+echo
+export DB_PASSWORD
+MySQL password: 
+(.venv) (base) cindychang@CindydeMacBook-Pro Machine_Learning % python publish_recommendations.py \
+  --file ML_RECOMMENDATION.csv
+/Users/cindychang/Documents/NYU/school/DBS/Final Project/chang_liu_lin_p3_su26/Machine_Learning/publish_recommendations.py:62: SADeprecationWarning: The Result.tuples() method is deprecated, Row now behaves like a tuple and can unpack types directly. (deprecated since: 2.1.0)
+  connection.execute(select(profile.c.Profile_Id, profile.c.Email)).tuples().all()
+Validated 80 recommendations with Rec_Id 11-90.
+(.venv) (base) cindychang@CindydeMacBook-Pro Machine_Learning % python publish_recommendations.py \
+  --file ML_RECOMMENDATION.csv \
+  --commit
+/Users/cindychang/Documents/NYU/school/DBS/Final Project/chang_liu_lin_p3_su26/Machine_Learning/publish_recommendations.py:62: SADeprecationWarning: The Result.tuples() method is deprecated, Row now behaves like a tuple and can unpack types directly. (deprecated since: 2.1.0)
+  connection.execute(select(profile.c.Profile_Id, profile.c.Email)).tuples().all()
+Inserted 80 recommendations with Rec_Id 11-90.

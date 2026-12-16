@@ -1,0 +1,12 @@
+﻿Profile_Id,Email,Watch_Id,Start_Time,End_Time,Progress,Completed,Content_Id,Season_Id,Episode_Id
+1,olivia72@example.com,1,2026-09-10 12:30:00,2026-09-10 13:20:00,40,False,56,,
+2,ava96@example.com,2,2026-09-01 20:15:00,2026-09-01 21:00:00,100,True,80,1,6
+1,yuchen80@example.com,3,2026-10-06 17:00:00,2026-10-06 19:05:00,100,True,4,,
+1,ava96@example.com,4,2026-09-09 19:15:00,2026-09-09 19:31:00,40,False,79,2,1
+1,ethan31@example.com,5,2026-11-02 22:00:00,2026-11-02 22:45:00,40,False,28,,
+1,weiting19@example.com,6,2026-10-01 13:30:00,2026-10-01 13:44:00,40,False,90,2,6
+2,yuchen80@example.com,7,2026-10-16 15:45:00,2026-10-16 16:38:00,40,False,31,,
+1,lucas86@example.com,8,2026-09-03 18:30:00,2026-09-03 19:01:00,100,True,81,2,4
+1,emma35@example.com,9,2026-10-10 08:15:00,2026-10-10 10:45:00,100,True,8,,
+1,yuchen80@example.com,10,2026-10-22 09:45:00,2026-10-22 10:06:00,40,False,88,3,1
+1,olivia72@example.com,11,2026-09-11 12:30:00,2026-09-11 13:46:00,100,True,56,,

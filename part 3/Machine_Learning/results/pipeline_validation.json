@@ -1,0 +1,10 @@
+{
+  "catalog_labels_reproduced": 90,
+  "profiles_reproduced": 16,
+  "top_k_rows_reproduced": 80,
+  "chronological_rankings_reproduced": 30,
+  "future_rows_removed_test": "pass",
+  "impression_neutrality_test": "pass",
+  "primary_keys_checked": 23,
+  "foreign_keys_checked": 26
+}

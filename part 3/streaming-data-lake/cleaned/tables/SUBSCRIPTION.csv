@@ -1,0 +1,16 @@
+﻿Sub_Id,Start_Date,End_Date,Status,Email,Plan_Id
+1,2023-12-05,2024-03-04,Ended,emma35@example.com,2
+2,2024-03-04,,Active,emma35@example.com,3
+3,2023-03-04,,Active,liam78@example.com,1
+4,2024-03-17,2024-08-14,Ended,olivia72@example.com,1
+5,2024-08-14,,Active,olivia72@example.com,2
+6,2023-11-22,2024-05-20,Ended,noah23@example.com,2
+7,2024-05-20,,Active,noah23@example.com,3
+8,2024-06-28,,Active,ava96@example.com,2
+9,2023-11-19,2024-05-17,Ended,ethan31@example.com,1
+10,2024-05-17,,Active,ethan31@example.com,2
+11,2023-08-24,2024-04-20,Ended,mia67@example.com,1
+12,2024-04-20,,Active,mia67@example.com,2
+13,2023-04-06,,Active,lucas86@example.com,4
+14,2023-09-26,,Active,yuchen80@example.com,5
+15,2024-06-13,,Active,weiting19@example.com,6

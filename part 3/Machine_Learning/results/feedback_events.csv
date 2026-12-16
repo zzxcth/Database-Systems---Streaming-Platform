@@ -1,0 +1,13 @@
+Intersec_Id,Intersec_Date,Intersec_Type,Rec_Id,Profile_Id,Email,Content_Id,event_weight,provenance
+3,2026-09-10 19:00:00,Impression,2,1,ava96@example.com,77,0.0,Part II synthetic interaction
+6,2026-09-12 19:00:00,Impression,4,1,olivia72@example.com,1,0.0,Part II synthetic interaction
+7,2026-09-12 19:03:00,Click,4,1,olivia72@example.com,1,0.5,Part II synthetic interaction
+8,2026-09-12 19:10:00,Watch,4,1,olivia72@example.com,1,1.0,Part II synthetic interaction
+1,2026-10-02 19:00:00,Impression,1,1,weiting19@example.com,73,0.0,Part II synthetic interaction
+2,2026-10-02 19:02:00,Click,1,1,weiting19@example.com,73,0.5,Part II synthetic interaction
+9,2026-10-07 19:00:00,Impression,5,1,yuchen80@example.com,36,0.0,Part II synthetic interaction
+10,2026-10-07 19:05:00,Click,5,1,yuchen80@example.com,36,0.5,Part II synthetic interaction
+11,2026-10-07 19:14:00,Watch,5,1,yuchen80@example.com,36,1.0,Part II synthetic interaction
+12,2026-10-11 19:00:00,Impression,6,1,emma35@example.com,43,0.0,Part II synthetic interaction
+4,2026-10-17 19:00:00,Impression,3,2,yuchen80@example.com,15,0.0,Part II synthetic interaction
+5,2026-10-17 19:09:00,Dismiss,3,2,yuchen80@example.com,15,-1.0,Part II synthetic interaction

@@ -1,0 +1,9 @@
+﻿Review_Id,Profile_Id,Email,Content_Id,File_Path,Review_Date
+1,1,olivia72@example.com,56,cleaned/reviews/review_1.txt,2026-09-11
+2,2,ava96@example.com,80,cleaned/reviews/review_2.txt,2026-09-02
+3,1,yuchen80@example.com,4,cleaned/reviews/review_3.txt,2026-10-07
+4,1,ava96@example.com,79,cleaned/reviews/review_4.txt,2026-09-10
+5,1,ethan31@example.com,28,cleaned/reviews/review_5.txt,2026-11-04
+6,1,weiting19@example.com,90,cleaned/reviews/review_6.txt,2026-10-02
+7,2,yuchen80@example.com,31,cleaned/reviews/review_7.txt,2026-10-17
+8,1,lucas86@example.com,81,cleaned/reviews/review_8.txt,2026-09-04

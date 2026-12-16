@@ -1,8 +1,8 @@
 {
   "version": 1,
   "batch": {
-    "date": "2026-12-13",
-    "last_id": 180
+    "date": "2026-12-15",
+    "last_id": 280
   },
   "fingerprints": {
     "catalog": {
@@ -12,19 +12,19 @@
       "feature_version": 1
     },
     "behavior": {
-      "PROFILE": "1a325eacac849333321aebc232b5a98e1254bfbd96053fc61016fdbbfa5e180a",
-      "WATCH_HISTORY": "e060e9517ebbb99d54ad6562634dc1295aa28b0af8dc0ea5676c2beb92481504",
-      "RATING": "9aae0e7a1f9e0a92db3b37398b2022e7a9920232614e4dfd02016e1fb1ff78db",
-      "RECOMMENDATION_INTERSECTION": "abc25ee6640c5106b98f381aaafa4e88586274cb1beb3e02827b9dbe6fb3fc48",
+      "PROFILE": "d8b4d073e76b51edabe38dca9714afe98a0789b373399ef3b4e85ac51bf1e030",
+      "WATCH_HISTORY": "11834bb8c06bdd2672a7c5d2a10e5771d81e203a4d3f1822f5770e7dafc425d2",
+      "RATING": "2bd09cbd2544946dc6d56796c2e502c999bd0f61748ad6dce60d7431d3151219",
+      "RECOMMENDATION_INTERSECTION": "4981831819dcbc622efcd972bcb62b3338ac8f5874d2ae64a92af44bc3178af1",
       "released_content": "0d20302500fe437253babce03ae0a6a0b68afeabf89c4d0b75b7f7f8f08c27a7",
       "top_k": 5
     }
   },
   "publication": {
     "status": "inserted",
-    "rows": 90,
-    "first_id": 91,
-    "last_id": 180,
-    "publication_date": "2026-12-13"
+    "rows": 100,
+    "first_id": 181,
+    "last_id": 280,
+    "publication_date": "2026-12-15"
   }
 }

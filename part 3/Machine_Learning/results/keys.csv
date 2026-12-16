@@ -1,0 +1,50 @@
+table,constraint,columns,references,keys_checked,nullable_rows_skipped
+ACCOUNT,PK,Email,,10,0
+PLAN,PK,Plan_Id,,6,0
+CONTENT,PK,Content_Id,,90,0
+CAST,PK,Cast_Id,,390,0
+GENRE,PK,Genre_Id,,21,0
+ACCOUNT_ALIAS,PK,"Alias_Id, Email",,6,0
+ACCOUNT_ALIAS,FK,Email,ACCOUNT(Email),6,0
+PROFILE,PK,"Profile_Id, Email",,16,0
+PROFILE,FK,Email,ACCOUNT(Email),16,0
+SUBSCRIPTION,PK,Sub_Id,,15,0
+SUBSCRIPTION,FK,Email,ACCOUNT(Email),15,0
+SUBSCRIPTION,FK,Plan_Id,PLAN(Plan_Id),15,0
+MOVIE,PK,Content_Id,,60,0
+MOVIE,FK,Content_Id,CONTENT(Content_Id),60,0
+TV_SERIES,PK,Content_Id,,30,0
+TV_SERIES,FK,Content_Id,CONTENT(Content_Id),30,0
+CLASSIFIED_AS,PK,"Genre_Id, Content_Id",,249,0
+CLASSIFIED_AS,FK,Genre_Id,GENRE(Genre_Id),249,0
+CLASSIFIED_AS,FK,Content_Id,CONTENT(Content_Id),249,0
+FEATURES,PK,"Cast_Id, Content_Id",,415,0
+FEATURES,FK,Cast_Id,CAST(Cast_Id),415,0
+FEATURES,FK,Content_Id,CONTENT(Content_Id),415,0
+CONTENT_EXTERNAL_ID,PK,Content_Id,,90,0
+CONTENT_EXTERNAL_ID,FK,Content_Id,CONTENT(Content_Id),90,0
+CONTENT_ASSET,PK,Asset_Id,,90,0
+CONTENT_ASSET,FK,Content_Id,CONTENT(Content_Id),90,0
+CONTENT_INSIGHT,PK,Content_Id,,8,0
+CONTENT_INSIGHT,FK,Content_Id,CONTENT(Content_Id),8,0
+PAYMENT,PK,Payment_Id,,59,0
+PAYMENT,FK,Sub_Id,SUBSCRIPTION(Sub_Id),59,0
+SEASON,PK,"Content_Id, Season_Id",,62,0
+SEASON,FK,Content_Id,TV_SERIES(Content_Id),62,0
+EPISODE,PK,"Content_Id, Season_Id, Episode_Id",,293,0
+EPISODE,FK,"Content_Id, Season_Id","SEASON(Content_Id, Season_Id)",293,0
+RATING,PK,Rating_Id,,5,0
+RATING,FK,"Profile_Id, Email","PROFILE(Profile_Id, Email)",5,0
+RATING,FK,Content_Id,CONTENT(Content_Id),5,0
+RECOMMENDATION,PK,Rec_Id,,10,0
+RECOMMENDATION,FK,"Profile_Id, Email","PROFILE(Profile_Id, Email)",10,0
+RECOMMENDATION,FK,Content_Id,CONTENT(Content_Id),10,0
+REVIEW,PK,Review_Id,,8,0
+REVIEW,FK,"Profile_Id, Email","PROFILE(Profile_Id, Email)",8,0
+REVIEW,FK,Content_Id,CONTENT(Content_Id),8,0
+WATCH_HISTORY,PK,"Profile_Id, Email, Watch_Id",,11,0
+WATCH_HISTORY,FK,"Profile_Id, Email","PROFILE(Profile_Id, Email)",11,0
+WATCH_HISTORY,FK,Content_Id,CONTENT(Content_Id),11,0
+WATCH_HISTORY,FK,"Content_Id, Season_Id, Episode_Id","EPISODE(Content_Id, Season_Id, Episode_Id)",5,6
+RECOMMENDATION_INTERSECTION,PK,Intersec_Id,,12,0
+RECOMMENDATION_INTERSECTION,FK,Rec_Id,RECOMMENDATION(Rec_Id),12,0

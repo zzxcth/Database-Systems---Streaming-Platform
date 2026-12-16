@@ -1,0 +1,11 @@
+﻿Rec_Id,Rec_Date,Rec_Score,Rec_Reason,Profile_Id,Email,Content_Id
+1,2026-10-02,0.83,Because you watched The Blacklist (Crime),1,weiting19@example.com,73
+2,2026-09-10,0.68,Because you watched INVINCIBLE (Sci-Fi & Fantasy),1,ava96@example.com,77
+3,2026-10-17,0.84,Because you watched Nosferatu (Horror),2,yuchen80@example.com,15
+4,2026-09-12,0.65,Because you watched Bridget Jones: Mad About the Boy (Romance),1,olivia72@example.com,1
+5,2026-10-07,0.97,Because you watched Sonic the Hedgehog 3 (Action),1,yuchen80@example.com,36
+6,2026-10-11,0.87,Because you watched Companion (Science Fiction),1,emma35@example.com,43
+7,2026-09-02,0.9,Because you watched Game of Thrones (Action & Adventure),2,ava96@example.com,88
+8,2026-09-11,0.86,Because you watched Bridget Jones: Mad About the Boy (Romance),1,olivia72@example.com,24
+9,2026-11-03,0.61,Because you watched The Wild Robot (Family),1,ethan31@example.com,3
+10,2026-10-07,0.89,Because you watched Sonic the Hedgehog 3 (Science Fiction),1,yuchen80@example.com,58

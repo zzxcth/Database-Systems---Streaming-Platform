@@ -1,0 +1,60 @@
+﻿Payment_Id,Pay_Date,Amount,Method,Status,Sub_Id
+1,2023-12-05,17.99,Credit Card,Paid,1
+2,2024-01-04,17.99,Credit Card,Paid,1
+3,2024-02-03,17.99,Credit Card,Paid,1
+4,2024-03-04,24.99,Gift Card,Paid,2
+5,2024-04-03,24.99,Credit Card,Paid,2
+6,2024-05-03,24.99,Gift Card,Paid,2
+7,2024-06-02,24.99,Credit Card,Paid,2
+8,2023-03-04,7.99,PayPal,Paid,3
+9,2023-04-03,7.99,Gift Card,Paid,3
+10,2023-05-03,7.99,PayPal,Paid,3
+11,2023-06-02,7.99,PayPal,Paid,3
+12,2024-03-17,7.99,PayPal,Paid,4
+13,2024-04-16,7.99,Gift Card,Paid,4
+14,2024-05-16,7.99,Credit Card,Paid,4
+15,2024-06-15,7.99,Gift Card,Paid,4
+16,2024-08-14,17.99,PayPal,Paid,5
+17,2024-09-13,17.99,Gift Card,Paid,5
+18,2024-10-13,17.99,Gift Card,Paid,5
+19,2024-11-12,17.99,Credit Card,Paid,5
+20,2023-11-22,17.99,Gift Card,Paid,6
+21,2023-12-22,17.99,PayPal,Paid,6
+22,2024-01-21,17.99,Credit Card,Paid,6
+23,2024-02-20,17.99,Gift Card,Paid,6
+24,2024-05-20,24.99,Credit Card,Paid,7
+25,2024-06-19,24.99,Gift Card,Paid,7
+26,2024-07-19,24.99,Gift Card,Paid,7
+27,2024-08-18,24.99,PayPal,Paid,7
+28,2024-06-28,17.99,Gift Card,Paid,8
+29,2024-07-28,17.99,Gift Card,Paid,8
+30,2024-08-27,17.99,PayPal,Paid,8
+31,2024-09-26,17.99,Credit Card,Paid,8
+32,2023-11-19,7.99,Gift Card,Paid,9
+33,2023-12-19,7.99,Credit Card,Paid,9
+34,2024-01-18,7.99,Credit Card,Paid,9
+35,2024-02-17,7.99,Gift Card,Paid,9
+36,2024-05-17,17.99,Gift Card,Paid,10
+37,2024-06-16,17.99,Credit Card,Paid,10
+38,2024-07-16,17.99,PayPal,Paid,10
+39,2024-08-15,17.99,Credit Card,Paid,10
+40,2023-08-24,7.99,Credit Card,Paid,11
+41,2023-09-23,7.99,PayPal,Paid,11
+42,2023-10-23,7.99,Gift Card,Paid,11
+43,2023-11-22,7.99,Gift Card,Paid,11
+44,2024-04-20,17.99,Gift Card,Paid,12
+45,2024-05-20,17.99,Credit Card,Paid,12
+46,2024-06-19,17.99,PayPal,Paid,12
+47,2024-07-19,17.99,Gift Card,Paid,12
+48,2023-04-06,270.0,PayPal,Paid,13
+49,2023-05-06,270.0,Gift Card,Paid,13
+50,2023-06-05,270.0,PayPal,Paid,13
+51,2023-07-05,270.0,Gift Card,Paid,13
+52,2023-09-26,330.0,Credit Card,Paid,14
+53,2023-10-26,330.0,PayPal,Paid,14
+54,2023-11-25,330.0,Gift Card,Paid,14
+55,2023-12-25,330.0,Credit Card,Paid,14
+56,2024-06-13,390.0,PayPal,Paid,15
+57,2024-07-13,390.0,Gift Card,Paid,15
+58,2024-08-12,390.0,Gift Card,Paid,15
+59,2024-09-11,390.0,Gift Card,Paid,15

@@ -1,0 +1,7 @@
+﻿Plan_Id,Plan_Name,Monthly_Price,Max_Profiles,Currency,Country
+1,Basic,7.99,1,USD,United States
+2,Standard,17.99,2,USD,United States
+3,Premium,24.99,4,USD,United States
+4,Basic,270.0,1,TWD,Taiwan
+5,Standard,330.0,2,TWD,Taiwan
+6,Premium,390.0,4,TWD,Taiwan

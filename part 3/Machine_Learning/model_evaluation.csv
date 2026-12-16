@@ -1,0 +1,10 @@
+model,cohort,k,cases,profiles,hits,recall_at_k,ndcg_at_k,mrr,target_unavailable
+popularity,all,5,10,9,0,0.0,0.0,0.02013223104367139,0
+behavior,all,5,10,9,0,0.0,0.0,0.020346938504755663,0
+behavior_feedback,all,5,10,9,0,0.0,0.0,0.020390200455869655,0
+popularity,cold,5,9,9,0,0.0,0.0,0.02099740349159647,0
+behavior,cold,5,9,9,0,0.0,0.0,0.02099740349159647,0
+behavior_feedback,cold,5,9,9,0,0.0,0.0,0.02099740349159647,0
+popularity,warm,5,1,1,0,0.0,0.0,0.012345679012345678,0
+behavior,warm,5,1,1,0,0.0,0.0,0.014492753623188406,0
+behavior_feedback,warm,5,1,1,0,0.0,0.0,0.014925373134328358,0

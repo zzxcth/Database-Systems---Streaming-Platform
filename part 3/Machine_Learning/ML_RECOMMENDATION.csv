@@ -1,0 +1,81 @@
+Rec_Id,Rec_Date,Rec_Score,Rec_Reason,Profile_Id,Email,Content_Id
+11,2026-11-23,0.7406,ML v1 | Description and genre match to watch and rating history,1,ava96@example.com,80
+12,2026-11-23,0.6972,ML v1 | Description and genre match to watch and rating history,1,ava96@example.com,88
+13,2026-11-23,0.6427,ML v1 | Description and genre match to watch and rating history,1,ava96@example.com,56
+14,2026-11-23,0.6302,ML v1 | Description and genre match to watch and rating history,1,ava96@example.com,28
+15,2026-11-23,0.6302,ML v1 | Description and genre match to watch and rating history,1,ava96@example.com,90
+16,2026-11-23,0.7406,ML v1 | Description and genre match to watch and rating history,2,ava96@example.com,79
+17,2026-11-23,0.7102,ML v1 | Description and genre match to watch and rating history,2,ava96@example.com,88
+18,2026-11-23,0.6388,ML v1 | Description and genre match to watch and rating history,2,ava96@example.com,56
+19,2026-11-23,0.6388,ML v1 | Description and genre match to watch and rating history,2,ava96@example.com,90
+20,2026-11-23,0.5750,ML v1 | Description and genre match to watch and rating history,2,ava96@example.com,31
+21,2026-11-23,0.5750,ML v1 | Description and genre match to watch and rating history,1,emma35@example.com,56
+22,2026-11-23,0.5750,ML v1 | Description and genre match to watch and rating history,1,emma35@example.com,90
+23,2026-11-23,0.5750,ML v1 | Description and genre match to watch and rating history,1,emma35@example.com,80
+24,2026-11-23,0.5750,ML v1 | Description and genre match to watch and rating history,1,emma35@example.com,81
+25,2026-11-23,0.5750,ML v1 | Description and genre match to watch and rating history,1,emma35@example.com,79
+26,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,2,emma35@example.com,31
+27,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,2,emma35@example.com,8
+28,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,2,emma35@example.com,28
+29,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,2,emma35@example.com,56
+30,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,2,emma35@example.com,90
+31,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,3,emma35@example.com,31
+32,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,3,emma35@example.com,8
+33,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,3,emma35@example.com,28
+34,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,3,emma35@example.com,56
+35,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,3,emma35@example.com,90
+36,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,4,emma35@example.com,31
+37,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,4,emma35@example.com,8
+38,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,4,emma35@example.com,28
+39,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,4,emma35@example.com,56
+40,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,4,emma35@example.com,90
+41,2026-11-23,0.6854,ML v1 | Description and genre match to watch and rating history,1,ethan31@example.com,4
+42,2026-11-23,0.6387,ML v1 | Description and genre match to watch and rating history,1,ethan31@example.com,8
+43,2026-11-23,0.6302,ML v1 | Description and genre match to watch and rating history,1,ethan31@example.com,79
+44,2026-11-23,0.5906,ML v1 | Description and genre match to watch and rating history,1,ethan31@example.com,54
+45,2026-11-23,0.5906,ML v1 | Description and genre match to watch and rating history,1,ethan31@example.com,27
+46,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,1,liam78@example.com,31
+47,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,1,liam78@example.com,8
+48,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,1,liam78@example.com,28
+49,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,1,liam78@example.com,56
+50,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,1,liam78@example.com,90
+51,2026-11-23,0.6388,ML v1 | Description and genre match to watch and rating history,1,lucas86@example.com,56
+52,2026-11-23,0.6302,ML v1 | Description and genre match to watch and rating history,1,lucas86@example.com,4
+53,2026-11-23,0.6163,ML v1 | Description and genre match to watch and rating history,1,lucas86@example.com,70
+54,2026-11-23,0.5903,ML v1 | Description and genre match to watch and rating history,1,lucas86@example.com,61
+55,2026-11-23,0.5812,ML v1 | Description and genre match to watch and rating history,1,lucas86@example.com,62
+56,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,1,mia67@example.com,31
+57,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,1,mia67@example.com,8
+58,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,1,mia67@example.com,28
+59,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,1,mia67@example.com,56
+60,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,1,mia67@example.com,90
+61,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,2,mia67@example.com,31
+62,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,2,mia67@example.com,8
+63,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,2,mia67@example.com,28
+64,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,2,mia67@example.com,56
+65,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,2,mia67@example.com,90
+66,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,1,noah23@example.com,31
+67,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,1,noah23@example.com,8
+68,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,1,noah23@example.com,28
+69,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,1,noah23@example.com,56
+70,2026-11-23,1.0000,ML v1 | Cold start: historical watch popularity; stable tie break,1,noah23@example.com,90
+71,2026-11-23,0.6520,ML v1 | Description and genre match to behavior and recommendation feedback,1,olivia72@example.com,4
+72,2026-11-23,0.6345,ML v1 | Description and genre match to behavior and recommendation feedback,1,olivia72@example.com,8
+73,2026-11-23,0.6306,ML v1 | Description and genre match to behavior and recommendation feedback,1,olivia72@example.com,80
+74,2026-11-23,0.6303,ML v1 | Description and genre match to behavior and recommendation feedback,1,olivia72@example.com,79
+75,2026-11-23,0.6271,ML v1 | Description and genre match to behavior and recommendation feedback,1,olivia72@example.com,90
+76,2026-11-23,0.8074,ML v1 | Description and genre match to behavior and recommendation feedback,1,weiting19@example.com,73
+77,2026-11-23,0.7792,ML v1 | Description and genre match to behavior and recommendation feedback,1,weiting19@example.com,88
+78,2026-11-23,0.7076,ML v1 | Description and genre match to behavior and recommendation feedback,1,weiting19@example.com,80
+79,2026-11-23,0.6845,ML v1 | Description and genre match to behavior and recommendation feedback,1,weiting19@example.com,79
+80,2026-11-23,0.6559,ML v1 | Description and genre match to behavior and recommendation feedback,1,weiting19@example.com,56
+81,2026-11-23,0.6912,ML v1 | Description and genre match to behavior and recommendation feedback,1,yuchen80@example.com,28
+82,2026-11-23,0.6396,ML v1 | Description and genre match to behavior and recommendation feedback,1,yuchen80@example.com,79
+83,2026-11-23,0.6318,ML v1 | Description and genre match to behavior and recommendation feedback,1,yuchen80@example.com,56
+84,2026-11-23,0.6202,ML v1 | Description and genre match to behavior and recommendation feedback,1,yuchen80@example.com,8
+85,2026-11-23,0.6202,ML v1 | Description and genre match to behavior and recommendation feedback,1,yuchen80@example.com,81
+86,2026-11-23,0.5791,ML v1 | Description and genre match to behavior and recommendation feedback,2,yuchen80@example.com,56
+87,2026-11-23,0.5750,ML v1 | Description and genre match to behavior and recommendation feedback,2,yuchen80@example.com,90
+88,2026-11-23,0.5750,ML v1 | Description and genre match to behavior and recommendation feedback,2,yuchen80@example.com,80
+89,2026-11-23,0.5750,ML v1 | Description and genre match to behavior and recommendation feedback,2,yuchen80@example.com,81
+90,2026-11-23,0.5750,ML v1 | Description and genre match to behavior and recommendation feedback,2,yuchen80@example.com,79

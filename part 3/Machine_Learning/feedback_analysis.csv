@@ -1,0 +1,90 @@
+Profile_Id,Email,Content_Id,Name,source_action,before_rank,after_rank,before_score,after_score,in_before_top_k,in_after_top_k
+1,ava96@example.com,28,The Wild Robot,,4,4.0,0.6302091194912579,0.6302091194912579,True,True
+1,ava96@example.com,56,Bridget Jones: Mad About the Boy,,3,3.0,0.6426588116766541,0.6426588116766541,True,True
+1,ava96@example.com,80,Game of Thrones,,1,1.0,0.7406273584737739,0.7406273584737739,True,True
+1,ava96@example.com,88,Hawaii Five-0,,2,2.0,0.6972150517624571,0.6972150517624571,True,True
+1,ava96@example.com,90,The Blacklist,,5,5.0,0.6302091194912579,0.6302091194912579,True,True
+2,ava96@example.com,31,Nosferatu,,5,5.0,0.575,0.575,True,True
+2,ava96@example.com,56,Bridget Jones: Mad About the Boy,,3,3.0,0.63875,0.63875,True,True
+2,ava96@example.com,79,INVINCIBLE,,1,1.0,0.7406273584737739,0.7406273584737739,True,True
+2,ava96@example.com,88,Hawaii Five-0,,2,2.0,0.7101746728480646,0.7101746728480646,True,True
+2,ava96@example.com,90,The Blacklist,,4,4.0,0.63875,0.63875,True,True
+1,emma35@example.com,56,Bridget Jones: Mad About the Boy,,1,1.0,0.575,0.575,True,True
+1,emma35@example.com,79,INVINCIBLE,,5,5.0,0.575,0.575,True,True
+1,emma35@example.com,80,Game of Thrones,,3,3.0,0.575,0.575,True,True
+1,emma35@example.com,81,Last Week Tonight with John Oliver,,4,4.0,0.575,0.575,True,True
+1,emma35@example.com,90,The Blacklist,,2,2.0,0.575,0.575,True,True
+2,emma35@example.com,8,Companion,,2,2.0,1.0,1.0,True,True
+2,emma35@example.com,28,The Wild Robot,,3,3.0,1.0,1.0,True,True
+2,emma35@example.com,31,Nosferatu,,1,1.0,1.0,1.0,True,True
+2,emma35@example.com,56,Bridget Jones: Mad About the Boy,,4,4.0,1.0,1.0,True,True
+2,emma35@example.com,90,The Blacklist,,5,5.0,1.0,1.0,True,True
+3,emma35@example.com,8,Companion,,2,2.0,1.0,1.0,True,True
+3,emma35@example.com,28,The Wild Robot,,3,3.0,1.0,1.0,True,True
+3,emma35@example.com,31,Nosferatu,,1,1.0,1.0,1.0,True,True
+3,emma35@example.com,56,Bridget Jones: Mad About the Boy,,4,4.0,1.0,1.0,True,True
+3,emma35@example.com,90,The Blacklist,,5,5.0,1.0,1.0,True,True
+4,emma35@example.com,8,Companion,,2,2.0,1.0,1.0,True,True
+4,emma35@example.com,28,The Wild Robot,,3,3.0,1.0,1.0,True,True
+4,emma35@example.com,31,Nosferatu,,1,1.0,1.0,1.0,True,True
+4,emma35@example.com,56,Bridget Jones: Mad About the Boy,,4,4.0,1.0,1.0,True,True
+4,emma35@example.com,90,The Blacklist,,5,5.0,1.0,1.0,True,True
+1,ethan31@example.com,4,Sonic the Hedgehog 3,,1,1.0,0.6854182389825159,0.6854182389825159,True,True
+1,ethan31@example.com,8,Companion,,2,2.0,0.6387499999999999,0.6387499999999999,True,True
+1,ethan31@example.com,27,Despicable Me 4,,5,5.0,0.5906273584737739,0.5906273584737739,True,True
+1,ethan31@example.com,54,Transformers One,,4,4.0,0.5906273584737739,0.5906273584737739,True,True
+1,ethan31@example.com,79,INVINCIBLE,,3,3.0,0.6302091194912579,0.6302091194912579,True,True
+1,liam78@example.com,8,Companion,,2,2.0,1.0,1.0,True,True
+1,liam78@example.com,28,The Wild Robot,,3,3.0,1.0,1.0,True,True
+1,liam78@example.com,31,Nosferatu,,1,1.0,1.0,1.0,True,True
+1,liam78@example.com,56,Bridget Jones: Mad About the Boy,,4,4.0,1.0,1.0,True,True
+1,liam78@example.com,90,The Blacklist,,5,5.0,1.0,1.0,True,True
+1,lucas86@example.com,4,Sonic the Hedgehog 3,,2,2.0,0.6302091194912579,0.6302091194912579,True,True
+1,lucas86@example.com,56,Bridget Jones: Mad About the Boy,,1,1.0,0.63875,0.63875,True,True
+1,lucas86@example.com,61,The Late Show with Stephen Colbert,,4,4.0,0.5903306621398713,0.5903306621398713,True,True
+1,lucas86@example.com,62,The Tonight Show Starring Jimmy Fallon,,5,5.0,0.5811549711024276,0.5811549711024276,True,True
+1,lucas86@example.com,70,Conan,,3,3.0,0.6162500000000001,0.6162500000000001,True,True
+1,mia67@example.com,8,Companion,,2,2.0,1.0,1.0,True,True
+1,mia67@example.com,28,The Wild Robot,,3,3.0,1.0,1.0,True,True
+1,mia67@example.com,31,Nosferatu,,1,1.0,1.0,1.0,True,True
+1,mia67@example.com,56,Bridget Jones: Mad About the Boy,,4,4.0,1.0,1.0,True,True
+1,mia67@example.com,90,The Blacklist,,5,5.0,1.0,1.0,True,True
+2,mia67@example.com,8,Companion,,2,2.0,1.0,1.0,True,True
+2,mia67@example.com,28,The Wild Robot,,3,3.0,1.0,1.0,True,True
+2,mia67@example.com,31,Nosferatu,,1,1.0,1.0,1.0,True,True
+2,mia67@example.com,56,Bridget Jones: Mad About the Boy,,4,4.0,1.0,1.0,True,True
+2,mia67@example.com,90,The Blacklist,,5,5.0,1.0,1.0,True,True
+1,noah23@example.com,8,Companion,,2,2.0,1.0,1.0,True,True
+1,noah23@example.com,28,The Wild Robot,,3,3.0,1.0,1.0,True,True
+1,noah23@example.com,31,Nosferatu,,1,1.0,1.0,1.0,True,True
+1,noah23@example.com,56,Bridget Jones: Mad About the Boy,,4,4.0,1.0,1.0,True,True
+1,noah23@example.com,90,The Blacklist,,5,5.0,1.0,1.0,True,True
+1,olivia72@example.com,1,The Gorge,Watch,48,,0.48875,,False,False
+1,olivia72@example.com,4,Sonic the Hedgehog 3,,6,1.0,0.6335041623655805,0.6519931483889193,False,True
+1,olivia72@example.com,8,Companion,,12,2.0,0.575,0.634528117140098,False,True
+1,olivia72@example.com,79,INVINCIBLE,,1,4.0,0.6426588116766541,0.6302808071947723,True,True
+1,olivia72@example.com,80,Game of Thrones,,3,3.0,0.63875,0.6305599327459206,True,True
+1,olivia72@example.com,81,Last Week Tonight with John Oliver,,4,6.0,0.63875,0.6270871024975858,True,False
+1,olivia72@example.com,88,Hawaii Five-0,,5,7.0,0.63875,0.6270871024975858,True,False
+1,olivia72@example.com,90,The Blacklist,,2,5.0,0.63875,0.6270871024975858,True,True
+1,weiting19@example.com,56,Bridget Jones: Mad About the Boy,,2,5.0,0.6387499999999999,0.6558662334022528,True,True
+1,weiting19@example.com,73,Reacher,Click,15,1.0,0.5525,0.8073901651090061,False,True
+1,weiting19@example.com,79,INVINCIBLE,,4,4.0,0.6302091194912579,0.6844510532926041,True,True
+1,weiting19@example.com,80,Game of Thrones,,3,3.0,0.6387499999999999,0.7076111731349453,True,True
+1,weiting19@example.com,88,Hawaii Five-0,,1,2.0,0.7025,0.7791574610327746,True,True
+1,weiting19@example.com,89,Sin senos sí hay paraíso,,5,6.0,0.5906273584737739,0.6270634830017308,True,False
+1,yuchen80@example.com,8,Companion,,3,4.0,0.6292899302085467,0.620196148145059,True,True
+1,yuchen80@example.com,28,The Wild Robot,,1,1.0,0.6835798604170936,0.6912186666587232,True,True
+1,yuchen80@example.com,36,The Lord of the Rings: The War of the Rohirrim,Watch,64,,0.47308452626030845,,False,False
+1,yuchen80@example.com,56,Bridget Jones: Mad About the Boy,,2,3.0,0.6432767322972792,0.631840104526098,True,True
+1,yuchen80@example.com,79,INVINCIBLE,,5,2.0,0.6187448656240493,0.6395674848330859,True,True
+1,yuchen80@example.com,81,Last Week Tonight with John Oliver,,4,5.0,0.6292899302085467,0.620196148145059,True,True
+2,yuchen80@example.com,4,Sonic the Hedgehog 3,,5,7.0,0.575,0.5058081783689121,True,False
+2,yuchen80@example.com,8,Companion,,1,14.0,0.6530774855512138,0.43917708272894096,True,False
+2,yuchen80@example.com,15,The Substance,Dismiss,14,,0.520625,,False,False
+2,yuchen80@example.com,28,The Wild Robot,,3,8.0,0.575,0.49510416631114174,True,False
+2,yuchen80@example.com,56,Bridget Jones: Mad About the Boy,,2,1.0,0.5883876693940817,0.5791098365290825,True,True
+2,yuchen80@example.com,79,INVINCIBLE,,8,5.0,0.575,0.575,False,True
+2,yuchen80@example.com,80,Game of Thrones,,6,3.0,0.575,0.575,False,True
+2,yuchen80@example.com,81,Last Week Tonight with John Oliver,,7,4.0,0.575,0.575,False,True
+2,yuchen80@example.com,90,The Blacklist,,4,2.0,0.575,0.575,True,True

@@ -1,0 +1,17 @@
+Profile_Id,Email,prior_watch,actionable_titles,before_top_k,after_top_k,shared_titles,set_changed,order_changed
+1,ava96@example.com,True,0,80|88|56|28|90,80|88|56|28|90,5,False,False
+2,ava96@example.com,True,0,79|88|56|90|31,79|88|56|90|31,5,False,False
+1,emma35@example.com,True,0,56|90|80|81|79,56|90|80|81|79,5,False,False
+2,emma35@example.com,False,0,31|8|28|56|90,31|8|28|56|90,5,False,False
+3,emma35@example.com,False,0,31|8|28|56|90,31|8|28|56|90,5,False,False
+4,emma35@example.com,False,0,31|8|28|56|90,31|8|28|56|90,5,False,False
+1,ethan31@example.com,True,0,4|8|79|54|27,4|8|79|54|27,5,False,False
+1,liam78@example.com,False,0,31|8|28|56|90,31|8|28|56|90,5,False,False
+1,lucas86@example.com,True,0,56|4|70|61|62,56|4|70|61|62,5,False,False
+1,mia67@example.com,False,0,31|8|28|56|90,31|8|28|56|90,5,False,False
+2,mia67@example.com,False,0,31|8|28|56|90,31|8|28|56|90,5,False,False
+1,noah23@example.com,False,0,31|8|28|56|90,31|8|28|56|90,5,False,False
+1,olivia72@example.com,True,1,79|90|80|81|88,4|8|80|79|90,3,True,True
+1,weiting19@example.com,True,1,88|56|80|79|89,73|88|80|79|56,4,True,True
+1,yuchen80@example.com,True,1,28|56|8|81|79,28|79|56|8|81,5,False,True
+2,yuchen80@example.com,True,1,8|56|28|90|4,56|90|80|81|79,2,True,True
